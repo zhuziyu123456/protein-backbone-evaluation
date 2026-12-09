@@ -1,0 +1,5 @@
+User-supplied source: rama_pipeline.py
+Source SHA-256: 18d393a7d5a5c228cedc3c68b52bd9e213580dd6c0d431fd73d13cae4e821bb2
+Prepared: 2026-12-09
+Edits: replace fixed server path; add --chem-data-dir / environment configuration, --out-dir, --keep-raw; document actual outputs.
+Scientific analysis logic and limitations retained. Source paths and private research inputs omitted.

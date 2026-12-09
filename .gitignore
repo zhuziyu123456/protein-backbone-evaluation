@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+*.pdb
+*.cif
+*.xtc
+*.dcd
+*.trr
+*.tpr
+*.log
+.env
+.DS_Store
